@@ -1,0 +1,9 @@
+com/demo/shipping/ShippingController$ShippingStats.class
+com/demo/shipping/ShippingController.class
+com/demo/shipping/ShippingController$ShippingEstimate.class
+com/demo/shipping/ShippingController$Shipment.class
+com/demo/shipping/ShippingController$ShippingEstimateRequest.class
+com/demo/shipping/ShippingController$BatchStatusUpdate.class
+com/demo/shipping/ShippingApplication.class
+com/demo/shipping/ShippingController$ShipmentRequest.class
+com/demo/shipping/ShippingController$ShipmentTracking.class

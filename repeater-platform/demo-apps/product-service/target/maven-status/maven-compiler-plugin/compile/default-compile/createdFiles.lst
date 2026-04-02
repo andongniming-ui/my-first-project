@@ -1,0 +1,5 @@
+com/demo/product/ProductApplication.class
+com/demo/product/ProductController.class
+com/demo/product/ProductController$ProductReview.class
+com/demo/product/ProductController$Product.class
+com/demo/product/ProductController$ProductStats.class

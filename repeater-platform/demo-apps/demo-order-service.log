@@ -1,0 +1,14 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2026-03-26 00:22:46.201  INFO 305325 --- [           main] com.demo.order.OrderApplication          : Starting OrderApplication v1.0.0 using Java 1.8.0_472 on VM-0-16-opencloudos with PID 305325 (/opt/repeater-platform/demo-apps/demo-order-service/target/demo-order-service.jar started by root in /opt/repeater-platform/demo-apps)
+2026-03-26 00:22:46.210  INFO 305325 --- [           main] com.demo.order.OrderApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-26 00:22:48.202  INFO 305325 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-03-26 00:22:48.262  INFO 305325 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-26 00:22:48.262  INFO 305325 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]

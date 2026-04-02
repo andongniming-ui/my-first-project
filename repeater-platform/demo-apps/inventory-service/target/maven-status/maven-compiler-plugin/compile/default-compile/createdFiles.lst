@@ -1,0 +1,8 @@
+com/demo/inventory/InventoryController$InventoryItem.class
+com/demo/inventory/InventoryController$BatchInventoryRequest.class
+com/demo/inventory/InventoryController.class
+com/demo/inventory/InventoryController$InventoryReservation.class
+com/demo/inventory/InventoryController$InventoryStats.class
+com/demo/inventory/InventoryApplication.class
+com/demo/inventory/InventoryController$InventoryTransaction.class
+com/demo/inventory/InventoryController$InventoryAlert.class
